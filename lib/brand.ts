@@ -50,7 +50,7 @@ export const brand = {
     phone: '+27 76 895 2322',
     whatsapp: '+27 76 895 2322',
     whatsappLink: 'https://wa.me/27768952322',
-    email: 'chaukeolia78@gmail.com',
+    email: 'olia@timeoutstyle.co.za',
     hours: '',
   },
 
@@ -61,7 +61,7 @@ export const brand = {
     twitter: '',
     twitterHandle: '',
     whatsappShare: '',
-    email: 'mailto:chaukeolia78@gmail.com',
+    email: 'mailto:olia@timeoutstyle.co.za',
     website: '',
   },
 
@@ -76,7 +76,7 @@ export const brand = {
   email: {
     fromName: 'Timeout',
     // from address comes from RESEND_FROM_EMAIL env
-    replyTo: 'chaukeolia78@gmail.com',
+    replyTo: 'olia@timeoutstyle.co.za',
     orderConfirmationSubject: 'Your Timeout order is confirmed',
     orderShippedSubject: 'Your order is on its way',
     newsletterWelcomeSubject: 'Welcome to Timeout',
